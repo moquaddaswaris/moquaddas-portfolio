@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme{
+    --color-background: #f8f3e9;
+    --color-foreground: #4d4d4d;
+
+    --color-primary: #222222;
+    --color-secondary: #7b7b7b;
+    --color-tertiary: #f8f8f8;
+
+    --color-dark: #010101;
+    --color-buttons: #4d4d4d;
+    --font-main: acumin-pro, "Acumin Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-heading: "Lobster", sans-serif;
+    --font-logo: "Lavishly Yours", cursive;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-main);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes slideUp {
+  from {
+    transform: rotate(-90deg) translateY(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: rotate(-90deg) translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up-line {
+  animation: slideUp 1s ease-out forwards;
+}
