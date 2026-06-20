@@ -3,7 +3,7 @@ import CodeCard from '../components/CodeCard';
 
 const About = () => {
   return (
-    <section id='about' className='scroll-mt-15 min-h-screen flex gap-15 justify-center items-start pt-10'>
+    <section id='about' className='scroll-mt-20 min-h-screen flex gap-15 justify-center items-start'>
       <div className="about h-[80vh] w-[50vw]">
         <h1 className='text-6xl pb-4 font-heading'>Who I Am</h1>
         <div className="para flex flex-col gap-6 leading-relaxed font-sans">
@@ -37,7 +37,6 @@ Duration    : 2024 - 2028`}/>
 > UI/UX Design`}/>
 
       </div>
-
     </section>
   )
 }

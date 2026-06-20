@@ -13,8 +13,12 @@ const Hero = () => {
                 <div className="line h-px w-[90%] bg-foreground mb-7 mt-2 opacity-30"></div>
                 <div className="about pb-5 text-[18px] font-sans">Exploring the intersection of technology, creativity, and innovation. Building modern web experiences while diving deeper into machine learning and data science.</div>
                 <div className='buttons flex gap-4'>
-                  <Button>View Projects</Button>
-                  <a href="/Moquaddas_Resume2026.pdf" target='_blank'><Button variant="secondary">Download Resume</Button></a>
+                  <a href="#works">
+                    <Button>View Projects</Button>
+                  </a>
+                  <a href="/Moquaddas_Resume2026.pdf" target='_blank'>
+                    <Button variant="secondary">Download Resume</Button>
+                  </a>
                 </div>
             </div>
 
@@ -27,6 +31,7 @@ const Hero = () => {
         <div className="handles">
           
         </div>
+        <div className="w-[90%] h-px bg-foreground/20 mb-7 mt-20 mx-auto"></div>
     </section>
   )
 }

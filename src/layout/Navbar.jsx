@@ -11,7 +11,7 @@ const navLinks = [
 
 const Navbar = () => {
   return (
-    <header className='sticky top-0  bg-transparent z-10'>
+    <header className='sticky top-0  bg-transparent z-100'>
       <nav className='flex items-center justify-between px-12 py-4 bg-white/10 backdrop-blur-md border-foreground/20 border'>
         <div className="logo -my-4">
         <a href="#home">

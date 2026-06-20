@@ -38,10 +38,11 @@ import { TbChartHistogram } from "react-icons/tb";
 const Skills = () => {
   return (
     <section>
+      <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
       <div className="min-h-screen flex">
           <div className="w-30 whitespace-nowrap h-screen flex flex-col justify-center items-center">
             <div className="heading text-4xl text-center pb-5 -rotate-90 font-sans">TECHNOLOGIES I USE</div> 
-            <div className="w-40 h-2 bg-secondary  -rotate-90 ml-9 text-center mt-7"></div>
+            <div className="w-40 h-2 bg-primary/90 -rotate-90 ml-9 text-center mt-7"></div>
           </div>
 
           <div className="tech-stack h-full">
@@ -93,10 +94,10 @@ const Skills = () => {
               <SkillCard title="Scikit-learn" Icon={SiScikitlearn} color="text-[#F7931E]" />
               <SkillCard title="OpenCV" Icon={SiOpencv} color="text-[#5C3EE8]" />
             </div>
-            <div className="w-[70%] h-px bg-foreground/20 mb-10 mx-auto"></div>
         </div>
 
       </div>
+      <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
     </section>
   );
 };
