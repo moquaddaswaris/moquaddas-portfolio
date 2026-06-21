@@ -1,37 +1,58 @@
 import React from 'react'
-import Button from '../components/Button';
 import profileImg from "../assets/profile.png";
 
 const Hero = () => {
   return (
     <section id='home' className='min-h-screen bg-amber-00 scroll-mt-18'>
-        <div className='flex flex-col items-center justify-center lg:gap-4 lg:flex-row'>
+      <div className='flex flex-col items-center justify-center lg:gap-4 lg:flex-row'>
 
-            <div className="text-content sm:flex sm:flex-col justify-center lg:h-[50vh] lg:w-[45vw] w-[90%]">
-                <div className="name lg:text-8xl sm:text-[11rem] sm:leading-none font-heading lg:pb-4 sm:pb-10 sm:pt-10">Hi, I'm Moquaddas</div>
-                <div className="tech-stack font-bold lg:font-sans sm:font-sans! lg:text-xl sm:text-4xl sm:w-150">Full-Stack Developer • ML Enthusiast • Data Science Learner</div>
-                <div className="line h-2px w-[90%] bg-primary/60 mb-7 mt-2 pb-px"></div>
-                <div className="about pb-9 lg:text-[18px] sm:text-3xl">Exploring the intersection of technology, creativity, and innovation. Building modern web experiences while diving deeper into machine learning and data science.</div>
-                <div className='buttons flex gap-4 sm:mb-15 sm:mt-20 lg:mt-0 lg:mb-0'>
-                  <a href="#works">
-                    <button className="lg:rounded-3xl font-semibold font-sans lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px] sm:font-sans!">View Projects</button>
-                  </a>
-                  <a href="/Moquaddas_Resume2026.pdf" target='_blank'>
-                    <button className="lg:rounded-3xl font-semibold font-sans lg:px-5 lg:py-3 border border-foreground text-foreground hover:bg-foreground hover:text-background transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px] sm:font-sans!">Download Resume</button>
-                  </a>
-                </div>
-            </div>
+        <div className="text-content sm:flex sm:flex-col justify-center lg:h-[50vh] lg:w-[45vw] w-[90%]">
+          <div className="name lg:text-[110px] sm:text-[11rem] sm:leading-none font-heading lg:pb-4 sm:pb-10 sm:pt-10">
+            Hi, I'm Moquaddas
+          </div>
 
-            <div className='profile-image lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden border border-foreground/30 rounded-4xl mt-2 shadow-sm hover:scale-105 transition-transform duration-300'>
-              <img className='w-full h-full object-cover' src={profileImg} alt="Moquaddas"/>
-            </div>
+          <div className="tech-stack font-bold font-sans!npm runde  lg:text-xl sm:text-4xl sm:w-150">
+            Full-Stack Developer • ML Enthusiast • Data Science Learner
+          </div>
 
+          <div className="line h-px w-[90%] bg-primary/60 mb-7 mt-2"></div>
+
+          <div className="about pb-9 lg:text-[18px] sm:text-3xl">
+            Exploring the intersection of technology, creativity, and innovation.
+            Building modern web experiences while diving deeper into machine
+            learning and data science.
+          </div>
+
+          <div className='buttons flex gap-4 sm:mb-15 sm:mt-20 lg:mt-0 lg:mb-0'>
+            <a href="#works">
+              <button className="lg:rounded-3xl font-semibold !font-sans lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
+                View Projects
+              </button>
+            </a>
+
+            <a href="/Moquaddas_Resume2026.pdf" target='_blank' rel="noreferrer">
+              <button className="lg:rounded-3xl font-semibold !font-sans lg:px-5 lg:py-3 border border-foreground text-foreground hover:bg-foreground hover:text-background active:bg-foreground active:text-background transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
+                Download Resume
+              </button>
+            </a>
+          </div>
         </div>
 
-        <div className="handles">
-          
+        <div className='profile-image lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden border border-foreground/30 rounded-4xl mt-2 shadow-sm hover:scale-105 active:scale-95 transition-transform duration-300'>
+          <img
+            className='w-full h-full object-cover'
+            src={profileImg}
+            alt="Moquaddas"
+          />
         </div>
-        <div className="w-[90%] h-px bg-foreground/20 mb-7 mt-20 mx-auto"></div>
+
+      </div>
+
+      <div className="handles">
+
+      </div>
+
+      <div className="w-[90%] h-px bg-foreground/20 mb-7 mt-20 mx-auto"></div>
     </section>
   )
 }

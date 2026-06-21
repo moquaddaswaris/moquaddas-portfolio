@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@theme{
+@theme {
     --color-background: #f8f3e9;
     --color-foreground: #4d4d4d;
 
@@ -10,9 +10,11 @@
 
     --color-dark: #010101;
     --color-buttons: #4d4d4d;
-    --font-main: acumin-pro, "Acumin Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --font-heading: "Lobster", sans-serif;
+
+    --font-main: "Outfit", sans-serif;
+    --font-heading: "Lobster", cursive;
     --font-logo: "Lavishly Yours", cursive;
+    --font-sans: "Outfit", sans-serif;
 }
 
 body {
