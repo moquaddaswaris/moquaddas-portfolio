@@ -33,8 +33,8 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className='sticky top-0 bg-transparent z-50'>
-      <nav className='flex items-center justify-between lg:px-12 lg:py-4 sm:py-8 sm:px-12 sm:text-[40px] lg:text-[18px] bg-white/10 backdrop-blur-md lg:border-foreground/20 sm:border-foreground/50 border'>
+    <header className='sticky top-0 sm:w-[106vw] lg:w-full bg-transparent z-50'>
+      <nav className='flex items-center justify-between lg:px-12 lg:py-4 sm:py-8 sm:px-12 sm:text-[40px] lg:text-[18px] bg-white/10 backdrop-blur-md lg:border-foreground/20 sm:border-foreground/50 border w-full'>
 
         <div className="logo -my-4">
           <a href="#home">
