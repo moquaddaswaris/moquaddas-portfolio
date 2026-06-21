@@ -37,15 +37,15 @@ import { TbChartHistogram } from "react-icons/tb";
 
 const Skills = () => {
   return (
-    <section id="skills">
+    <section id="skills" className="min-h-screen">
       <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
-      <div className="min-h-screen flex">
+      <div className="flex">
           <div className="w-30 whitespace-nowrap h-screen flex flex-col justify-center items-center">
             <div className="heading text-4xl text-center pb-5 -rotate-90 font-sans">TECHNOLOGIES I USE</div> 
             <div className="w-40 h-2 bg-primary/90 -rotate-90 ml-9 text-center mt-7"></div>
           </div>
 
-          <div className="tech-stack h-full">
+          <div className="tech-stack">
             <h1 className="font-bold pb-3 text-xl text-foreground/70">Languages</h1>
             <div className="flex gap-5 flex-wrap pb-10">
               <SkillCard title="C" Icon={SiC} color="text-blue-500" />

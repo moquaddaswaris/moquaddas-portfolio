@@ -11,11 +11,11 @@ const Hero = () => {
             Hi, I'm Moquaddas
           </div>
 
-          <div className="tech-stack font-bold font-sans!npm runde  lg:text-xl sm:text-4xl sm:w-150">
+          <div className="tech-stack font-bold font-sans! lg:text-xl sm:text-4xl sm:w-150">
             Full-Stack Developer • ML Enthusiast • Data Science Learner
           </div>
 
-          <div className="line h-px w-[90%] bg-primary/60 mb-7 mt-2"></div>
+          <div className="line sm:h-px lg:p-px w-[90%] bg-primary/60 mb-7 mt-2"></div>
 
           <div className="about pb-9 lg:text-[18px] sm:text-3xl">
             Exploring the intersection of technology, creativity, and innovation.
@@ -25,13 +25,13 @@ const Hero = () => {
 
           <div className='buttons flex gap-4 sm:mb-15 sm:mt-20 lg:mt-0 lg:mb-0'>
             <a href="#works">
-              <button className="lg:rounded-3xl font-semibold !font-sans lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
+              <button className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
                 View Projects
               </button>
             </a>
 
             <a href="/Moquaddas_Resume2026.pdf" target='_blank' rel="noreferrer">
-              <button className="lg:rounded-3xl font-semibold !font-sans lg:px-5 lg:py-3 border border-foreground text-foreground hover:bg-foreground hover:text-background active:bg-foreground active:text-background transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
+              <button className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 border border-foreground text-foreground hover:bg-foreground hover:text-background active:bg-foreground active:text-background transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-3xl lg:text-[18px]">
                 Download Resume
               </button>
             </a>

@@ -13,7 +13,7 @@ const StackBullet = ({techStack}) => {
 const ProjectCard = ({title,desc,image,stackKeys,demoLink,demoText,
   githubLink}) => {
   return (
-    <div className="relative w-90 h-110 rounded-3xl overflow-hidden font-sans hover:-translate-y-7 hover:scale-110 hover:z-50 transform-gpu transition-all duration-500 border-primary shadow-lg shadow-primary/70">
+    <div className="relative w-90 h-110 rounded-3xl overflow-hidden font-sans hover:-translate-y-7 hover:scale-110 hover:z-30 transform-gpu transition-all duration-500 border-primary shadow-lg shadow-primary/70">
         <img
             src={image}
             alt={title}
