@@ -24,6 +24,7 @@ const Button = ({
         sm: "px-3 py-2 text-sm",
         md: "px-5 py-2.5 text-base",
         lg: "px-7 py-4 text-lg",
+        ph: "sm:px-15 lg:px-5 sm:py-5 lg:py-2.5 rounded-full lg:text-base sm:text-[32px]"
     };
 
     return (

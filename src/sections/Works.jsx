@@ -85,7 +85,6 @@ const Works = () => {
           />
         ))}
       </div>
-
       <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
     </section>
   );
