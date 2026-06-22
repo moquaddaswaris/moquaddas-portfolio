@@ -11,14 +11,14 @@ const CodeCard = ({ title, code }) => {
           <div className="lg:w-3 lg:h-3 sm:h-5 sm:w-5 rounded-full bg-green-400"></div>
         </div>
 
-        <div className="lg:text-[12px] sm:text-3xl font-sans font-bold flex justify-center w-full">
+        <div className="lg:text-[12px] sm:text-4xl font-sans font-bold flex justify-center w-full">
           {title}
         </div>
       </div>
 
       {/* Content */}
       <pre className="p-6 overflow-x-auto">
-        <code className="lg:text-base sm:text-3xl sm:text-primary">
+        <code className="lg:text-base sm:text-4xl sm:text-primary">
           {code}
         </code>
       </pre>

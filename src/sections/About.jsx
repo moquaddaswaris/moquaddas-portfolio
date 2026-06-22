@@ -9,7 +9,7 @@ const About = () => {
           <h1 className=' text-primary'>Get to</h1>
           <h1 className=' text-foreground/80'>Know Me</h1>
         </div>
-        <div className="para flex flex-col gap-6 leading-relaxed font-sans sm:text-3xl lg:text-[18px]">
+        <div className="para flex flex-col gap-6 leading-relaxed font-sans sm:text-[2.5rem] lg:text-[18px]">
           <p>
             I'm Moquaddas Tanweer Waris, a B.Tech undergraduate in Computer Science & Design Engineering (2028) at RGIPT. Passionate about full-stack development and machine learning, I enjoy turning ideas into interactive and user-friendly applications.
           </p>

@@ -49,7 +49,7 @@ const Skills = () => {
           </div>
 
           <div className="tech-stack sm:pl-10 lg:pl-0">
-            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Languages</h1>
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-5xl text-foreground/70">Languages</h1>
             <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10">
               <SkillCard title="C" Icon={SiC} color="text-blue-500" />
               <SkillCard title="C++" Icon={SiCplusplus} color="text-blue-500" />
@@ -61,7 +61,7 @@ const Skills = () => {
             </div>
             <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
-            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Development</h1>
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-5xl text-foreground/70">Development</h1>
             <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10"> 
               <SkillCard title="Tailwind CSS" Icon={RiTailwindCssFill} color="text-[#38BDF8]" />
               <SkillCard title="Bootstrap" Icon={FaBootstrap} color="text-[#7952B3]" />
@@ -75,7 +75,7 @@ const Skills = () => {
             <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
 
-            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Tools</h1>
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-5xl text-foreground/70">Tools</h1>
             <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10">
               <SkillCard title="Git" Icon={SiGit} color="text-orange-600" />
               <SkillCard title="GitHub" Icon={SiGithub} color="text-foreground" />
@@ -89,7 +89,7 @@ const Skills = () => {
             </div>
             <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
-            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Libraries</h1>
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-5xl text-foreground/70">Libraries</h1>
             <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-16">
               <SkillCard title="NumPy" Icon={SiNumpy} color="text-[#4D77CF]" />
               <SkillCard title="Pandas" Icon={SiPandas} color="text-[#150458]" />

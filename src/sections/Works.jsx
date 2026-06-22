@@ -63,7 +63,7 @@ const Works = () => {
           <h1 className='text-foreground/70'>Innovations.</h1>
         </div>
 
-        <p className='font-sans lg:w-162 sm:w-230 lg:text-base sm:text-[28px] sm:leading-none'>
+        <p className='font-sans lg:w-162 sm:w-230 lg:text-base sm:text-[2.5rem] sm:leading-none'>
           A collection of projects that demonstrate my skills in software
           development, robotics, and electronics. Each project represents a
           unique challenge solved through careful design, technical expertise,
