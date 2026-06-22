@@ -5,33 +5,31 @@ import "swiper/css";
 
 const scene = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuxzz1Zz5OetMSMPT6iLfYJTc8RN1zJYI9eEl6frBexA&s=10";
 
-const description =
-  "Deployed the official RGIPT IEEE chapter platform with event registration, admin CMS, Canvas API dynamic ID card generation, and SendGrid email pipeline; 90 confirmed registrations, 1,000+ total visitors.";
 
 const projects = [
   {
     title: "The Aura Bot",
-    desc: description,
+    desc: "A high-speed Line Following Robot (LFR) designed to autonomously navigate tracks with precision and speed. The robot utilizes advanced sensor arrays and optimized control algorithms to detect and follow paths accurately, ensuring smooth turns, rapid response times, and stable performance in competitive environments.",
     image: scene,
-    stackKeys: ["React", "TailwindCSS", "Vite"],
+    stackKeys: ["Arduino", "C++", "IR Sensors", "PID Control", "Motor Driver", "DC Motors"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Live Demo",
     githubLink: "https://github.com/yourusername/aura-bot",
   },
   {
-    title: "IEEE RGIPT Platform",
-    desc: description,
+    title: "Movie Recommender",
+    desc: "A Machine Learning project that recommends movies using vectorization and cosine similarity. Movie features are converted into numerical vectors, and similarity scores are calculated to suggest movies that closely match a user's selected title, enabling personalized movie recommendations.",
     image: scene,
-    stackKeys: ["React", "Node.js", "MongoDB"],
+    stackKeys: ["Python", "Pandas", "NumPy", "Scikit-learn", "NLTK", "CountVectorizer", "Cosine Similarity", "Streamlit"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Live Demo",
     githubLink: "https://github.com/yourusername/ieee-platform",
   },
   {
     title: "Portfolio Website",
-    desc: "Personal portfolio showcasing projects and skills.",
+    desc: "A modern and responsive personal portfolio website showcasing my projects, skills, and experience. Built with a clean UI, smooth animations, and optimized performance, it provides an engaging platform to highlight my work, technical expertise, and contact information.",
     image: scene,
-    stackKeys: ["React", "TailwindCSS", "Vite"],
+    stackKeys: ["React", "TailwindCSS", "JavaScript", "Vite", "React Icons", "GitHub Pages"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Portfolio",
     githubLink: "https://github.com/yourusername/portfolio",
@@ -46,10 +44,10 @@ const projects = [
     githubLink: "https://github.com/yourusername/task-manager",
   },
   {
-    title: "Weather Dashboard",
-    desc: "Real-time weather forecasting dashboard with API integration.",
+    title: "Perfect Guess Game",
+    desc: "A simple command-line Number Guessing Game built in Python where players try to guess a randomly generated number within a limited number of attempts. The game provides hints after each guess, making it an interactive way to practice Python fundamentals such as loops, conditionals, and user input handling.",
     image: scene,
-    stackKeys: ["React", "TailwindCSS", "OpenWeather API"],
+    stackKeys: ["Python", "Random Module", "CLI"],
     demoLink: "https://weather-demo.com",
     demoText: "Live Demo",
     githubLink: "https://github.com/yourusername/weather-dashboard",

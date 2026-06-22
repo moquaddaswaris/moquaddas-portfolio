@@ -31,7 +31,7 @@ const Contact = () => {
                     </div>
 
                     <div className="handles flex flex-wrap lg:gap-5 sm:gap-x-20 sm:gap-y-10">
-                        <a href='https://www.linkedin.com/in/moquaddas-waris/' className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 border-transparent hover:shadow-lg hover:border-foreground/10 hover:border" target='_blank' rel="noopener noreferrer">
+                        <a href='https://www.linkedin.com/in/moquaddas-waris/' className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg border-transparent hover:shadow-lg hover:border-foreground/10 hover:border" target='_blank' rel="noopener noreferrer">
                             <div className='flex font-sans gap-2 justify-center items-center p-2'>
                                 <FaLinkedin className="text-[#0A66C2] lg:flex sm:hidden" size={45}/>
                                 <FaLinkedin className="text-[#0A66C2] sm:flex lg:hidden" size={80}/>
@@ -41,7 +41,7 @@ const Contact = () => {
                                 </div>
                             </div>
                         </a>
-                        <a href='' className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-foreground/10 border-transparent hover:border" target='_blank' rel="noopener noreferrer">
+                        <a href='' className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg hover:shadow-lg hover:border-foreground/10 border-transparent hover:border" target='_blank' rel="noopener noreferrer">
                             <div className='flex font-sans gap-2 justify-center items-center p-2'>
                                 <IoIosMailOpen className="text-[#EA4335] lg:flex sm:hidden" size={45}/>
                                 <IoIosMailOpen className="text-[#EA4335] sm:flex lg:hidden" size={80}/>
@@ -51,7 +51,7 @@ const Contact = () => {
                                 </div>
                             </div>
                         </a>
-                        <a href='https://www.instagram.com/moquaddas_waris.exe/' target='_blank' rel="noopener noreferrer" className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:border-foreground/10 border-transparent hover:border hover:shadow-lg">
+                        <a href='https://www.instagram.com/moquaddas_waris.exe/' target='_blank' rel="noopener noreferrer" className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg hover:border-foreground/10 border-transparent hover:border hover:shadow-lg">
                             <div className='flex font-sans gap-2 justify-center items-center p-2'>
                                 <FaInstagram className='text-pink-600 lg:flex sm:hidden'  size={45}/>
                                 <FaInstagram className='text-pink-600 sm:flex lg:hidden'  size={80}/>
@@ -61,7 +61,7 @@ const Contact = () => {
                                 </div>
                             </div>
                         </a>
-                        <a href='tel:+919798966505 ' target='_blank' rel="noopener noreferrer" className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:border-foreground/10 hover:border border-transparent hover:shadow-lg">
+                        <a href='tel:+919798966505 ' target='_blank' rel="noopener noreferrer" className="flex lg:w-55 sm:w-80 rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg hover:border-foreground/10 hover:border border-transparent hover:shadow-lg">
                             <div className='flex font-sans gap-2 justify-center items-center p-2'>
                                 <FaSquarePhone className="text-green-700 lg:flex sm:hidden" size={45}/>
                                 <FaSquarePhone className="text-green-700 sm:flex lg:hidden" size={80}/>
@@ -74,7 +74,7 @@ const Contact = () => {
                     </div>
                 </div>
                 
-                <div className="pl-9 pt-10 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[52vh] sm:w-[80vw] sm:rounded-4xl">
+                <div className="pl-9 pt-10 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[52vh] sm:w-[80vw] sm:rounded-4xl">
                     <div className="lg:text-[45px] sm:text-[80px] font-semibold font-sans gap-2">Get in touch.</div>
                     <div className='lg:py-2 sm:py-5'>
                         <label className='font-sans sm:text-3xl lg:text-base sm:ml-2 lg:m-0'>Your Name</label>

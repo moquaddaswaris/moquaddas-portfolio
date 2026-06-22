@@ -35,7 +35,7 @@ const ProjectCard = ({
           {title}
         </h2>
 
-        <p className="text-tertiary/80 lg:text-[13px] sm:text-2xl pr-4 sm:pl-5 lg:pl-0">
+        <p className="text-tertiary/80 lg:text-[13px] sm:text-2xl pr-4 sm:pl-5 lg:pl-0 sm:w-[92%] lg:w-fit">
           {desc}
         </p>
 
