@@ -73,7 +73,7 @@ const Works = () => {
         </p>
       </div>
 
-      <div className='flex gap-8 flex-wrap justify-center items-center pb-20'>
+      <div className='flex lg:gap-8 sm:gap-15 flex-wrap justify-center items-center pb-20'>
         {projects.map((project, index) => (
           <ProjectCard
             key={index}
