@@ -22,7 +22,7 @@ const Contact = () => {
 
                 <div className="left-part lg:w-[36vw] sm:w-220">
                     <div className="lg:pb-30 sm:pb-60 pt-10">
-                        <div className="lg:text-[40px] sm:text-[90px] font-semibold lg:pb-1 sm:pb-5 flex lg:gap-2 sm:gap-7">
+                        <div className="lg:text-[40px] sm:text-[90px] font-semibold lg:pb-1 flex lg:gap-2 sm:gap-4">
                             <h1 className='text-primary/90'>Contact</h1><h1 className='text-foreground/70'>Me</h1>
                         </div>
                         <p className='font-sans lg:text-base sm:text-4xl'>I'm always open to discussing new projects,

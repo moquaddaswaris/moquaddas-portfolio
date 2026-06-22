@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { Component } from 'react';
 import ProjectCard from '../components/ProjectCard';
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
 
 const scene = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuxzz1Zz5OetMSMPT6iLfYJTc8RN1zJYI9eEl6frBexA&s=10";
 
@@ -57,13 +59,13 @@ const projects = [
 const Works = () => {
   return (
     <section id='works' className='min-h-screen scroll-mt-18'>
-      <div className='pb-15 mx-auto w-162 text-center'>
-        <div className='text-7xl font-heading mb-3 flex justify-center gap-4'>
-          <h1>Projects &</h1>
+      <div className='lg:pb-15 sm:pb-20 mx-auto text-center flex flex-col items-center'>
+        <div className='lg:text-7xl sm:text-8xl font-heading mb-3 sm:mt-7 lg:mt-2 lg:flex-row sm:flex sm:flex-col sm:justify-start'>
+          <h1 className='text-primary/95'>Projects &</h1>
           <h1 className='text-foreground/70'>Innovations.</h1>
         </div>
 
-        <p className='font-sans'>
+        <p className='font-sans lg:w-162 sm:w-230 lg:text-base sm:text-[28px] sm:leading-none'>
           A collection of projects that demonstrate my skills in software
           development, robotics, and electronics. Each project represents a
           unique challenge solved through careful design, technical expertise,
@@ -85,7 +87,10 @@ const Works = () => {
           />
         ))}
       </div>
-      <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
+
+      <div className='lg:hidden sm:flex'>
+        
+      </div>
     </section>
   );
 };

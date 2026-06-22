@@ -38,16 +38,19 @@ import { TbChartHistogram } from "react-icons/tb";
 const Skills = () => {
   return (
     <section id="skills" className="min-h-screen">
-      <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
-      <div className="flex">
-          <div className="w-30 whitespace-nowrap h-screen flex flex-col justify-center items-center">
-            <div className="heading text-4xl text-center pb-5 -rotate-90 font-sans">TECHNOLOGIES I USE</div> 
-            <div className="w-40 h-2 bg-primary/90 -rotate-90 ml-9 text-center mt-7"></div>
+    <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
+      <div className="lg:flex">
+          <div className="lg:w-30 lg:whitespace-nowrap lg:h-screen sm:pt-10 flex flex-col lg:justify-center sm:justify-start lg:items-center sm:pl-8 lg:pl-0">
+            <div className="heading lg:text-4xl sm:text-6xl lg:pb-5 sm:m-0 lg:-rotate-90 font-sans font-bold lg:flex sm:text-start gap-3">
+              <h1 className="lg:text-primary/80 sm:text-primary">TECHNOLOGIES</h1>
+              <h1 className="text-foreground/70">I USE</h1>
+            </div> 
+            <div className="lg:w-40 sm:w-70 sm:mt-2 sm:mb-15 lg:mb-0 lg:h-1.5 sm:h-2 bg-primary/90 lg:-rotate-90 lg:ml-9 text-center lg:mt-7"></div>
           </div>
 
-          <div className="tech-stack">
-            <h1 className="font-bold pb-3 text-xl text-foreground/70">Languages</h1>
-            <div className="flex gap-5 flex-wrap pb-10">
+          <div className="tech-stack sm:pl-10 lg:pl-0">
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Languages</h1>
+            <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10">
               <SkillCard title="C" Icon={SiC} color="text-blue-500" />
               <SkillCard title="C++" Icon={SiCplusplus} color="text-blue-500" />
               <SkillCard title="HTML" Icon={FaHtml5} color="text-orange-500" />
@@ -56,10 +59,10 @@ const Skills = () => {
               <SkillCard title="SQL" Icon={FaDatabase} color="text-[#00758F]" />
               <SkillCard title="Python" Icon={FaPython} color="text-yellow-500" />
             </div>
-            <div className="w-[70%] h-px bg-foreground/20 mb-10 mx-auto"></div>
+            <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
-            <h1 className="font-bold pb-3 text-xl text-foreground/70">Development</h1>
-            <div className="flex gap-5 flex-wrap pb-10"> 
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Development</h1>
+            <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10"> 
               <SkillCard title="Tailwind CSS" Icon={RiTailwindCssFill} color="text-[#38BDF8]" />
               <SkillCard title="Bootstrap" Icon={FaBootstrap} color="text-[#7952B3]" />
               <SkillCard title="JavaScript" Icon={FaJs} color="text-yellow-400" />
@@ -69,11 +72,11 @@ const Skills = () => {
               <SkillCard title="MySQL" Icon={SiMysql} color="text-[#00758F]" />
               <SkillCard title="MongoDB" Icon={SiMongodb} color="text-[#00684A]" />
             </div>
-            <div className="w-[70%] h-px bg-foreground/20 mb-10 mx-auto"></div>
+            <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
 
-            <h1 className="font-bold pb-3 text-xl text-foreground/70">Tools</h1>
-            <div className="flex gap-5 flex-wrap pb-10">
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Tools</h1>
+            <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-10">
               <SkillCard title="Git" Icon={SiGit} color="text-orange-600" />
               <SkillCard title="GitHub" Icon={SiGithub} color="text-foreground" />
               <SkillCard title="MySQL" Icon={SiMysql} color="text-[#00758F]" />
@@ -84,10 +87,10 @@ const Skills = () => {
               <SkillCard title="Arduino IDE" Icon={SiArduino} color="text-[#00979D]" />
               <SkillCard title="Jupyter Notebook" Icon={SiJupyter} color="text-[#F37626]" />
             </div>
-            <div className="w-[70%] h-px bg-foreground/20 mb-10 mx-auto"></div>
+            <div className="w-[70%] h-px lg:bg-foreground/20 sm:bg-primary/50 mb-10 mx-auto"></div>
 
-            <h1 className="font-bold pb-3 text-xl text-foreground/70">Libraries</h1>
-            <div className="flex gap-5 flex-wrap pb-16">
+            <h1 className="font-bold lg:pb-3 sm:pb-6 lg:text-xl sm:text-4xl text-foreground/70">Libraries</h1>
+            <div className="flex lg:gap-5 sm:gap-x-10 sm:gap-y-5 flex-wrap pb-16">
               <SkillCard title="NumPy" Icon={SiNumpy} color="text-[#4D77CF]" />
               <SkillCard title="Pandas" Icon={SiPandas} color="text-[#150458]" />
               <SkillCard title="Matplotlib" Icon={TbChartHistogram} color="text-[#11557C]" />
