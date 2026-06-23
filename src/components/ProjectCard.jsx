@@ -20,7 +20,7 @@ const ProjectCard = ({
   githubLink,
 }) => {
   return (
-    <div className="relative lg:w-90 sm:w-220 lg:h-110 sm:h-230 rounded-3xl overflow-hidden font-sans border-primary shadow-lg shadow-primary/70 hover:-translate-y-7 hover:scale-110 hover:z-30 active:-translate-y-7 active:scale-110 active:z-30 transform-gpu transition-all duration-500">
+    <div className="relative lg:w-90 sm:w-220 lg:h-110 sm:h-230 rounded-3xl overflow-hidden font-sans border-primary shadow-lg shadow-black/60 hover:-translate-y-7 hover:scale-110 hover:z-30 active:-translate-y-7 active:scale-110 active:z-30 transform-gpu transition-all duration-500">
       <img
         src={image}
         alt={title}
