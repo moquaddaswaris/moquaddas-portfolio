@@ -12,9 +12,56 @@ FaPhone
 } from "react-icons/fa";
 import { IoIosMailOpen } from "react-icons/io";
 import { FaSquarePhone } from "react-icons/fa6";
-
+import emailjs from "@emailjs/browser";
+import ThankyouPanel from '../components/ThankyouPanel';
 
 const Contact = () => {
+    const [isSubmitted, setIsSubmitted] = useState(false);
+    const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    message: "",
+    });
+
+    const handleChange = (e) => {
+    setFormData({
+        ...formData,
+        [e.target.name]: e.target.value,
+    });
+    };
+
+    const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    try {
+        await emailjs.send(
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        {
+            name: formData.name,
+            email: formData.email,
+            phone: formData.phone,
+            message: formData.message,
+        },
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+        );
+
+        setIsSubmitted(true);
+        alert("Message sent successfully!");
+
+        setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        message: "",
+        });
+    } catch (error) {
+        console.error(error);
+        alert("Failed to send message.");
+    }
+    };
+
   return (
     <section id='contact'>
             <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
@@ -74,26 +121,35 @@ const Contact = () => {
                     </div>
                 </div>
                 
-                <div className="pl-9 pt-10 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[55vh] sm:w-[85vw] sm:rounded-4xl sm:mb-15 lg:mb-0">
+                {isSubmitted?<ThankyouPanel/>:<form onSubmit={handleSubmit} className="pl-9 pt-10 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[55vh] sm:w-[85vw] sm:rounded-4xl sm:mb-15 lg:mb-0">
                     <div className="lg:text-[45px] sm:text-[80px] font-semibold font-sans gap-2">Get in touch.</div>
                     <div className='lg:py-2 sm:py-5 flex flex-col sm:gap-2 lg:gap-0'>
                         <label className='font-sans sm:text-4xl lg:text-base sm:ml-2 lg:m-0'>Your Name</label>
-                        <input className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl' type='text'></input>
+                        <input name='name' value={formData.name} onChange={handleChange} required className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl'></input>
                     </div>
                     <div className='lg:py-2 sm:py-5 flex flex-col sm:gap-2 lg:gap-0'>
                         <label className='font-sans sm:text-4xl lg:text-base sm:ml-2 lg:m-0'>Email Address</label>
-                        <input className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl' type='text'></input>
+                        <input name='email' value={formData.email} onChange={handleChange} type='email' required className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl' ></input>
                     </div>
                     <div className='lg:py-2 sm:py-5 flex flex-col sm:gap-2 lg:gap-0'>
                         <label className='font-sans sm:text-4xl lg:text-base sm:ml-2 lg:m-0'>Phone Number</label>
-                        <input className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl' type='text'></input>
+                        <input name='phone' value={formData.phone} type='tel' onChange={handleChange} required className='w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl'></input>
                     </div>
                     <div className='lg:py-2 sm:py-5 pb-3 flex flex-col sm:gap-2 lg:gap-0'>
                         <label className='font-sans sm:text-4xl lg:text-base sm:ml-2 lg:ml-0'>Your Message</label>
-                        <textarea className='w-[90%] lg:h-25 sm:h-60 lg:rounded-xl sm:rounded-4xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl lg:pt-1 sm:pt-3'></textarea>
+                        <textarea name='message' value={formData.message} onChange={handleChange} required 
+                                                onKeyDown={(e) => {
+                            if (e.key === "Enter" && !e.shiftKey) {
+                            e.preventDefault();
+                            handleSubmit(e);
+                            }
+                        }}
+                        className='w-[90%] lg:h-25 sm:h-60 lg:rounded-xl sm:rounded-4xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl lg:pt-1 sm:pt-3'></textarea>
                     </div>
-                    <Button variant='primary' size='ph'>Submit</Button>
-                </div>
+                    <button type='submit' className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]">
+                        Submit
+                    </button>
+                </form>}
 
             </div>
         </section>
