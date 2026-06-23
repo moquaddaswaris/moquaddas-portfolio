@@ -1,6 +1,6 @@
 const ThankyouPanel = () => {
   return (
-    <div className="lg:pl-9 sm:pl-15 lg:pt-10 sm:pt-15 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-100 lg:w-[40vw] sm:h-[40vh] sm:w-[85vw] sm:rounded-4xl sm:mb-15 lg    :mb-0">
+    <div className="lg:pl-9 sm:pl-15 lg:pt-10 pr-10 sm:pt-15 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-100 lg:w-[40vw] sm:h-[40vh] sm:w-[85vw] sm:rounded-4xl text-center">
       <p className="lg:pb-5 sm:pb-10 pr-2 lg:text-5xl sm:text-8xl">Thank you for reaching out.</p>
       <p className="lg:text-base sm:text-4xl">  Your message has been received, and I'll be in touch with you soon. Looking forward to connecting with you!</p>
     </div>

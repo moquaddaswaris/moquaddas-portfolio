@@ -17,6 +17,7 @@ import ThankyouPanel from '../components/ThankyouPanel';
 
 const Contact = () => {
     const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isLoading, setIsLoading] = useState(false);
     const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -33,6 +34,7 @@ const Contact = () => {
 
     const handleSubmit = async (e) => {
     e.preventDefault();
+    setIsLoading(true);
 
     try {
         await emailjs.send(
@@ -48,7 +50,7 @@ const Contact = () => {
         );
 
         setIsSubmitted(true);
-        alert("Message sent successfully!");
+        // alert("Message sent successfully!");
 
         setFormData({
         name: "",
@@ -59,6 +61,8 @@ const Contact = () => {
     } catch (error) {
         console.error(error);
         alert("Failed to send message.");
+    } finally{
+        setIsLoading(false);
     }
     };
 
@@ -146,12 +150,22 @@ const Contact = () => {
                         }}
                         className='w-[90%] lg:h-25 sm:h-60 lg:rounded-xl sm:rounded-4xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl lg:pt-1 sm:pt-3'></textarea>
                     </div>
-                    <button type='submit' className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]">
+                    <button type='submit' disabled={isLoading} className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]">
                         Submit
                     </button>
                 </form>}
 
             </div>
+            {isLoading && (
+                <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50">
+                    <div className="bg-tertiary lg:rounded-2xl sm:rounded-4xl lg:px-8 sm:px-25 lg:py-6 sm:py-26 shadow-xl flex flex-col items-center gap-4">
+                    <div className="lg:w-10 lg:h-10 sm:h-20 sm:w-20 lg:border-4 sm:border-8 border-primary border-t-transparent rounded-full animate-spin"></div>
+                    <p className="text-foreground font-semibold sm:text-5xl lg:text-base lg:pt-2 sm:pt-7">
+                        Sending your message...
+                    </p>
+                    </div>
+                </div>
+                )}
         </section>
   )
 };
