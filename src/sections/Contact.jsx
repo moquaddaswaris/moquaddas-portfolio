@@ -159,7 +159,7 @@ const Contact = () => {
             {isLoading && (
                 <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50">
                     <div className="bg-tertiary lg:rounded-2xl sm:rounded-4xl lg:px-8 sm:px-25 lg:py-6 sm:py-26 shadow-xl flex flex-col items-center gap-4">
-                        <div className="lg:w-10 lg:h-10 sm:h-20 sm:w-20 lg:border-4 sm:border-8 border-primary border-t-transparent rounded-full animate-spin"></div>
+                        <div className="lg:w-10 lg:h-10 sm:h-20 sm:w-20 lg:border-4 sm:border-8 border-black border-t-transparent rounded-full animate-spin"></div>
                         <p className="text-foreground font-semibold sm:text-5xl lg:text-base lg:pt-2 sm:pt-7">
                             Sending your message...
                         </p>
