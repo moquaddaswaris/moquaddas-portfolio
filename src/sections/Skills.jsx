@@ -32,20 +32,58 @@ import { DiVisualstudio } from "react-icons/di";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { FaUnity } from "react-icons/fa6";
 import { TbChartHistogram } from "react-icons/tb";
-
+import { motion } from "framer-motion";
 
 
 const Skills = () => {
+    const container = {
+    hidden: {},
+    show: {
+      transition: {
+        staggerChildren: 0.06,
+      },
+    },
+  };
+
+  const item = {
+    hidden: {
+      opacity: 0,
+      y: 25,
+      scale: 0.9,
+    },
+    show: {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      transition: {
+        duration: 0.4,
+      },
+    },
+  };
   return (
     <section id="skills" className="min-h-screen">
     <div className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto"></div>
       <div className="lg:flex">
           <div className="lg:w-30 lg:whitespace-nowrap lg:h-screen sm:pt-10 flex flex-col lg:justify-center sm:justify-start lg:items-center sm:pl-8 lg:pl-0">
-            <div className="heading lg:text-4xl sm:text-6xl lg:pb-5 sm:m-0 lg:-rotate-90 font-sans font-bold lg:flex sm:text-start gap-3">
+            <motion.div 
+                initial={{ x: -80, opacity: 0 }}
+                whileInView={{ x: 0, opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.8,
+                type: "spring",
+              }}
+              className="heading lg:text-4xl sm:text-6xl lg:pb-5 sm:m-0 lg:-rotate-90 font-sans font-bold lg:flex sm:text-start gap-3">
               <h1 className="lg:text-primary/80 sm:text-primary">TECHNOLOGIES</h1>
               <h1 className="text-foreground/70">I USE</h1>
-            </div> 
-            <div className="lg:w-40 sm:w-70 sm:mt-2 sm:mb-15 lg:mb-0 lg:h-1.5 sm:h-2 bg-primary/90 lg:-rotate-90 lg:ml-9 text-center lg:mt-7"></div>
+            </motion.div> 
+            <motion.div 
+              initial={{ scaleX: 0 }}
+              whileInView={{ scaleX: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="lg:w-40 sm:w-70 sm:mt-2 sm:mb-15 lg:mb-0 lg:h-1.5 sm:h-2 bg-primary/90 lg:-rotate-90 lg:ml-9 text-center lg:mt-7">
+            </motion.div>
           </div>
 
           <div className="tech-stack sm:pl-10 lg:pl-0">

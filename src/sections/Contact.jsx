@@ -14,6 +14,8 @@ import { IoIosMailOpen } from "react-icons/io";
 import { FaSquarePhone } from "react-icons/fa6";
 import emailjs from "@emailjs/browser";
 import ThankyouPanel from '../components/ThankyouPanel';
+import { motion } from "framer-motion";
+
 
 const Contact = () => {
     const [isSubmitted, setIsSubmitted] = useState(false);
@@ -72,14 +74,24 @@ const Contact = () => {
             <div className="min-h-screen lg:flex-row sm:flex-col sm:flex gap-30 lg:justify-center sm:justify-start items-center">
 
                 <div className="left-part lg:w-[36vw] sm:w-220">
-                    <div className="lg:pb-30 sm:pb-60 pt-10">
+                    <motion.div
+                        initial={{ y: 40, opacity: 0 }}
+                        whileInView={{ y: 0, opacity: 1 }}
+                        viewport={{ once: true }}
+                        transition={{
+                            duration: 0.9,
+                            type: "spring",
+                        }}
+                        className="lg:pb-30 sm:pb-60 pt-10"
+                        >
                         <div className="lg:text-[40px] sm:text-[90px] font-semibold lg:pb-1 flex lg:gap-2 sm:gap-4">
-                            <h1 className='text-primary/90'>Contact</h1><h1 className='text-foreground/70'>Me</h1>
+                            <h1 className='text-primary/90'>Contact</h1>
+                            <h1 className='text-foreground/70'>Me</h1>
                         </div>
                         <p className='font-sans lg:text-xl sm:text-[2.5rem] leading-none'>I'm always open to discussing new projects,
                             internship opportunities, and collaborations.
                             Feel free to connect through any of the channels below.</p>
-                    </div>
+                    </motion.div>
 
                     <div className="handles flex flex-wrap lg:gap-5 sm:gap-x-15 sm:gap-y-10">
                         <a href='https://www.linkedin.com/in/moquaddas-waris/' className="flex lg:w-55 sm:w-95 sm:h-35 lg:h-full rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg border-transparent hover:shadow-lg hover:border-foreground/10 hover:border" target='_blank' rel="noopener noreferrer">
