@@ -14,7 +14,7 @@ const Footer = () => {
               Waris.
           </span>
           <a
-            href="https://github.com/moquaddas-waris718"
+            href="https://github.com/moquaddaswaris"
             target="_blank"
             rel="noopener noreferrer"
             className="text-foreground/60 hover:text-foreground active:text-foreground transition-colors duration-300"
@@ -24,7 +24,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://linkedin.com/in/moquaddas-waris"
+            href="https://linkedin.com/in/moquaddaswaris"
             target="_blank"
             rel="noopener noreferrer"
             className="text-foreground/60 hover:text-[#0A66C2] active:text-[#0A66C2] transition-colors duration-300"

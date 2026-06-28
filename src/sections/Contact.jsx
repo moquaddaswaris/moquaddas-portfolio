@@ -94,13 +94,13 @@ const Contact = () => {
                     </motion.div>
 
                     <div className="handles flex flex-wrap lg:gap-5 sm:gap-x-15 sm:gap-y-10">
-                        <a href='https://www.linkedin.com/in/moquaddas-waris/' className="flex lg:w-55 sm:w-95 sm:h-35 lg:h-full rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg border-transparent hover:shadow-lg hover:border-foreground/10 hover:border" target='_blank' rel="noopener noreferrer">
+                        <a href='https://www.linkedin.com/in/moquaddaswaris/' className="flex lg:w-55 sm:w-95 sm:h-35 lg:h-full rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg border-transparent hover:shadow-lg hover:border-foreground/10 hover:border" target='_blank' rel="noopener noreferrer">
                             <div className='flex font-sans gap-2 justify-center items-center p-2'>
                                 <FaLinkedin className="text-[#0A66C2] lg:flex sm:hidden" size={45}/>
                                 <FaLinkedin className="text-[#0A66C2] sm:flex lg:hidden" size={85}/>
                                 <div>
                                     <h1 className='font-bold sm:text-5xl lg:text-base'>LinkedIn</h1>
-                                    <div className='lg:text-[15px] sm:text-3xl text-foreground/80'>/moquaddas-waris</div>
+                                    <div className='lg:text-[15px] sm:text-3xl text-foreground/80'>/moquaddaswaris</div>
                                 </div>
                             </div>
                         </a>

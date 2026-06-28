@@ -14,7 +14,7 @@ const projects = [
     stackKeys: ["Arduino", "C++", "IR Sensors", "PID Control", "Motor Driver", "DC Motors"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Live Demo",
-    githubLink: "https://github.com/yourusername/aura-bot",
+    githubLink: "https://github.com/moquaddaswaris",
   },
   {
     title: "Movie Recommender",
@@ -23,7 +23,7 @@ const projects = [
     stackKeys: ["Python", "Pandas", "NumPy", "Scikit-learn", "NLTK", "CountVectorizer", "Cosine Similarity", "Streamlit"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Live Demo",
-    githubLink: "https://github.com/yourusername/ieee-platform",
+    githubLink: "https://github.com/moquaddaswaris",
   },
   {
     title: "Portfolio Website",
@@ -32,7 +32,7 @@ const projects = [
     stackKeys: ["React", "TailwindCSS", "JavaScript", "Vite", "React Icons", "GitHub Pages"],
     demoLink: "https://moquaddaswaris.com",
     demoText: "Portfolio",
-    githubLink: "https://github.com/yourusername/portfolio",
+    githubLink: "https://github.com/moquaddaswaris",
   },
   {
     title: "Task Manager",
@@ -41,7 +41,7 @@ const projects = [
     stackKeys: ["React", "Node.js", "MongoDB"],
     demoLink: "https://taskmanager-demo.com",
     demoText: "Live Demo",
-    githubLink: "https://github.com/yourusername/task-manager",
+    githubLink: "https://github.com/moquaddaswaris",
   },
   {
     title: "Perfect Guess Game",
@@ -50,7 +50,7 @@ const projects = [
     stackKeys: ["Python", "Random Module", "CLI"],
     demoLink: "https://weather-demo.com",
     demoText: "Live Demo",
-    githubLink: "https://github.com/yourusername/weather-dashboard",
+    githubLink: "https://github.com/moquaddaswaris",
   },
 ];
 
