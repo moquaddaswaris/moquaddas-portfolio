@@ -120,7 +120,7 @@ const Contact = () => {
                                 <FaInstagram className='text-pink-600 sm:flex lg:hidden'  size={85}/>
                                 <div>
                                     <h1 className='font-bold sm:text-5xl lg:text-base'>Instagram</h1>
-                                    <div className='lg:text-[15px] sm:text-3xl text-foreground/80'>moquaddas_waris.exe</div>
+                                    <div className='lg:text-[15px] sm:text-3xl text-foreground/80'>moquaddaswaris</div>
                                 </div>
                             </div>
                         </a>
