@@ -1,39 +1,68 @@
-import React, { Component } from 'react';
-import ProjectCard from '../components/ProjectCard';
-import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
+import React from "react";
+import ProjectCard from "../components/ProjectCard";
 
-const scene = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuxzz1Zz5OetMSMPT6iLfYJTc8RN1zJYI9eEl6frBexA&s=10";
-
+const scene = "/projects/default.jpg";
 
 const projects = [
   {
+    title: "Non-Profit Organization Website",
+    desc: "A modern and responsive website developed for a charitable trust to establish its digital presence and communicate its mission, vision, programs, and community initiatives. The platform includes dedicated sections for the foundation, membership and volunteering, online donations, and a secure payment experience, with a focus on accessibility, transparency, and responsive design.",
+    image: "/projects/azmat-e-dewa.jpg",
+    stackKeys: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MongoDB",
+      "Razorpay",
+      "Git",
+      "GitHub",
+    ],
+    demoLink: "https://azmatedewa.in",
+    demoText: "Visit Website",
+    githubLink: "https://github.com/moquaddaswaris/azmat-e-dewa-foundation",
+  },
+
+  {
+    title: "Cinescope Movie Recommender",
+    desc: "A Machine Learning-based movie recommendation system that suggests similar movies based on their genres, keywords, overview, cast, and crew. The project uses text vectorization and cosine similarity to analyze movie features and generate relevant recommendations from a large movie dataset.",
+    image: "/projects/cinescope.jpg",
+    stackKeys: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Cosine Similarity"
+    ],
+    demoLink: "https://cinescope-movie-recommender.vercel.app/",
+    demoText: "Live Demo",
+    githubLink: "https://github.com/moquaddaswaris/cinescope-movie-recommender",
+  },
+
+  {
     title: "The Aura Bot",
     desc: "A high-speed Line Following Robot (LFR) designed to autonomously navigate tracks with precision and speed. The robot utilizes advanced sensor arrays and optimized control algorithms to detect and follow paths accurately, ensuring smooth turns, rapid response times, and stable performance in competitive environments.",
-    image: scene,
-    stackKeys: ["Arduino", "C++", "IR Sensors", "PID Control", "Motor Driver", "DC Motors"],
-    demoLink: "https://moquaddaswaris.com",
+    image: "/projects/aura-bot.jpeg",
+    stackKeys: ["Arduino","STM32", "C", "IR Sensors", "PID Control", "Motor Driver", "DC Motors"],
+    demoLink: "https://www.linkedin.com/posts/moquaddaswaris_urjotsav2025-urjasangam-linefollowerbot-activity-7412516539536441344-q6CE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE67pXABiddwpQscJv7MTA0l9ouUrruNvUA",
     demoText: "Live Demo",
-    githubLink: "https://github.com/moquaddaswaris",
+    githubLink: "https://github.com/moquaddaswaris/project_blaze_iitb",
   },
-  {
-    title: "Movie Recommender",
-    desc: "A Machine Learning project that recommends movies using vectorization and cosine similarity. Movie features are converted into numerical vectors, and similarity scores are calculated to suggest movies that closely match a user's selected title, enabling personalized movie recommendations.",
-    image: scene,
-    stackKeys: ["Python", "Pandas", "NumPy", "Scikit-learn", "NLTK", "CountVectorizer", "Cosine Similarity", "Streamlit"],
-    demoLink: "https://moquaddaswaris.com",
-    demoText: "Live Demo",
-    githubLink: "https://github.com/moquaddaswaris",
-  },
+
   {
     title: "Portfolio Website",
     desc: "A modern and responsive personal portfolio website showcasing my projects, skills, and experience. Built with a clean UI, smooth animations, and optimized performance, it provides an engaging platform to highlight my work, technical expertise, and contact information.",
-    image: scene,
+    image: "/projects/portfolio.png",
     stackKeys: ["React", "TailwindCSS", "JavaScript", "Vite", "React Icons", "GitHub Pages"],
-    demoLink: "https://moquaddaswaris.com",
+    demoLink: "https://moquaddaswaris.netlify.app",
     demoText: "Portfolio",
-    githubLink: "https://github.com/moquaddaswaris",
+    githubLink: "https://github.com/moquaddaswaris/moquaddas-portfolio",
   },
+
   {
     title: "Task Manager",
     desc: "A full-stack task management application.",
@@ -43,27 +72,28 @@ const projects = [
     demoText: "Live Demo",
     githubLink: "https://github.com/moquaddaswaris",
   },
+
   {
     title: "Perfect Guess Game",
     desc: "A simple command-line Number Guessing Game built in Python where players try to guess a randomly generated number within a limited number of attempts. The game provides hints after each guess, making it an interactive way to practice Python fundamentals such as loops, conditionals, and user input handling.",
     image: scene,
     stackKeys: ["Python", "Random Module", "CLI"],
-    demoLink: "https://weather-demo.com",
+    demoLink: "",
     demoText: "Live Demo",
-    githubLink: "https://github.com/moquaddaswaris",
+    githubLink: "https://github.com/moquaddaswaris/the-perfect-guess-game",
   },
 ];
 
 const Works = () => {
   return (
-    <section id='works' className='min-h-screen scroll-mt-18'>
-      <div className='lg:pb-15 sm:pb-20 mx-auto text-center flex flex-col items-center'>
-        <div className='lg:text-7xl sm:text-8xl font-heading mb-3 sm:mt-7 lg:mt-2 lg:flex-row sm:flex sm:flex-col sm:justify-start'>
-          <h1 className='text-primary/95'>Projects &</h1>
-          <h1 className='text-foreground/70'>Innovations.</h1>
-        </div>
+    <section id="works" className="min-h-screen scroll-mt-18">
+      <div className="lg:pb-15 sm:pb-20 mx-auto text-center flex flex-col items-center">
+        <h1 className="lg:text-7xl sm:text-8xl font-heading mb-3 sm:mt-7 lg:mt-2 lg:flex-row sm:flex sm:flex-col sm:justify-start">
+          <span className="text-primary/95 block">Projects &</span>
+          <span className="text-foreground/70 block">Innovations.</span>
+        </h1>
 
-        <p className='font-sans lg:w-162 sm:w-230 lg:text-base sm:text-[2.5rem] sm:leading-none'>
+        <p className="font-sans px-7 lg:px-80 lg:text-base text-[2.5rem] leading-none">
           A collection of projects that demonstrate my skills in software
           development, robotics, and electronics. Each project represents a
           unique challenge solved through careful design, technical expertise,
@@ -71,23 +101,10 @@ const Works = () => {
         </p>
       </div>
 
-      <div className='flex lg:gap-8 sm:gap-15 flex-wrap justify-center items-center pb-20'>
-        {projects.map((project, index) => (
-          <ProjectCard
-            key={index}
-            title={project.title}
-            desc={project.desc}
-            image={project.image}
-            stackKeys={project.stackKeys}
-            demoLink={project.demoLink}
-            demoText={project.demoText}
-            githubLink={project.githubLink}
-          />
+      <div className="flex lg:gap-8 gap-15 flex-wrap justify-center items-center pb-20">
+        {projects.map((project) => (
+          <ProjectCard key={project.title} {...project} />
         ))}
-      </div>
-
-      <div className='lg:hidden sm:flex'>
-        
       </div>
     </section>
   );

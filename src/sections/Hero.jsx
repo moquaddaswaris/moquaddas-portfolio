@@ -21,7 +21,7 @@ const itemVariants = {
   show: { opacity: 1, y: 0 },
 };
   return (
-    <section id='home' className='min-h-screen bg-amber-00 scroll-mt-18'>
+    <section id='home' className='min-h-screen scroll-mt-18'>
       <motion.div  variants={leftVariants} initial="hidden" animate="show" className='flex flex-col items-center justify-center lg:gap-4 lg:flex-row'>
 
         <div className="text-content sm:flex sm:flex-col justify-center lg:h-[50vh] lg:w-[45vw] w-[90%]">
@@ -95,7 +95,7 @@ const itemVariants = {
           <img
             className='w-full h-full object-cover'
             src={profileImg}
-            alt="Moquaddas"
+            alt="Moquaddas waris"
           />
         </motion.div>
 

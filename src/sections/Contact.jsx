@@ -82,9 +82,9 @@ const Contact = () => {
                             duration: 0.9,
                             type: "spring",
                         }}
-                        className="lg:pb-30 sm:pb-60 pt-10"
+                        className="lg:pb-30 sm:pb-30 pt-10"
                         >
-                        <div className="lg:text-[40px] sm:text-[90px] font-semibold lg:pb-1 flex lg:gap-2 sm:gap-4">
+                        <div className="lg:text-[40px] text-[85px] font-semibold lg:pb-1 flex lg:gap-2 sm:gap-4">
                             <h1 className='text-primary/90'>Contact</h1>
                             <h1 className='text-foreground/70'>Me</h1>
                         </div>

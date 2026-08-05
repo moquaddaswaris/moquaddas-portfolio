@@ -33,8 +33,15 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className='sticky top-0 sm:w-[106vw] lg:w-full bg-transparent z-50'>
-      <nav className='flex items-center justify-between lg:px-12 lg:py-4 sm:py-8 sm:px-12 sm:text-[40px] lg:text-[18px] bg-white/10 backdrop-blur-md lg:border-foreground/20 sm:border-foreground/50 border w-full'>
+    <header className="sticky top-0 z-50 w-full">
+      <nav className="
+        flex items-center justify-between
+        w-full
+        pl-10 py-8
+        lg:px-12 lg:py-5
+        bg-white/10 backdrop-blur-md
+        border-b border-foreground/20
+      ">
 
         <div className="logo -my-4">
           <a href="#home">
@@ -73,12 +80,12 @@ const Navbar = () => {
         </div>
 
         {/* For Mobile Screen */}
-        <div className="mode sm:flex lg:hidden items-center font-sans!">
+        <div className="mode sm:flex lg:hidden items-center">
           <a
             href="#contact"
             className='transition-all group relative duration-300 hover:text-primary active:text-primary active:scale-95'
           >
-            <div className="border-foreground/40 rounded-full px-6 py-3 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl">
+            <div className="border-foreground/40 rounded-full px-6 py-3 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl font-bold">
               Contact
             </div>
             <span
@@ -94,7 +101,7 @@ const Navbar = () => {
             href="#skills"
             className='group relative pr-7 transition-all duration-300 hover:text-primary active:text-primary active:scale-95'
           >
-            <div className="border border-foreground/40 rounded-full px-6 py-2 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl">
+            <div className="border border-foreground/40 rounded-full px-6 py-3 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl font-bold">
               Stack
             </div>
           </a>
