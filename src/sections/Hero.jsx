@@ -1,4 +1,3 @@
-import React from 'react'
 import profileImg from "../assets/profile.png";
 import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
@@ -71,25 +70,17 @@ const itemVariants = {
         </div>
 
         <motion.div 
-          animate={{ 
-            y: [0, -12, 0],
-          }} 
-          transition={{
-            repeat: Infinity,
-            duration: 4,
-            ease: "easeInOut",
-          }}
           initial={{
             opacity: 0,
             y: 80,
-            }}
-          animate={{
-            opacity: 1,
-            y: 0,
           }}
+          animate={{ 
+            opacity: 1,
+            y: [0, -12, 0],
+          }} 
           transition={{
-            duration: 0.8,
-            ease: "easeOut",
+            opacity: { duration: 0.8, ease: "easeOut" },
+            y: { repeat: Infinity, duration: 4, ease: "easeInOut", delay: 0.8 },
           }}
           className='profile-image lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden border border-foreground/30 rounded-4xl mt-2 shadow-sm hover:scale-105 active:scale-95 transition-transform duration-300'>
           <img
