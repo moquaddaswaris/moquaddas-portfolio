@@ -34,8 +34,9 @@ body {
     color: var(--color-foreground);
 }
 
-html {
-  overflow-x: hidden;
+html,
+body {
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
