@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moquaddaswaris.netlify.app/sitemap.xml
-
+Sitemap: https://moquaddaswaris.me/sitemap.xml
