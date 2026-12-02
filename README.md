@@ -32,7 +32,8 @@ A responsive personal portfolio website built with **React**, **Vite**, **Tailwi
 Portfolio/
 ├── public/
 │   ├── projects/                 # Project card images
-│   ├── favicon.svg               # Calligraphic "Waris." favicon
+│   ├── favicon.ico               # Multi-size fallback favicon
+│   ├── favicon.png               # Primary PNG favicon (192x192)
 │   ├── Moquaddas_Waris_Resume_DS.pdf
 │   ├── robots.txt                # Search engine crawler rules
 │   ├── site.webmanifest          # Web app manifest

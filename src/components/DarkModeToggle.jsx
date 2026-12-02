@@ -56,14 +56,12 @@ const DarkModeToggle = ({ size = "md" }) => {
       type="button"
       aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
       onClick={() => setDarkMode((prev) => !prev)}
-      className={`cursor-pointer relative rounded-full transition-colors duration-300 ${
-        current.button
-      } ${darkMode ? "bg-foreground" : "bg-gray-300"}`}
+      className={`cursor-pointer relative rounded-full transition-colors duration-300 ${current.button
+        } ${darkMode ? "bg-foreground" : "bg-gray-300"}`}
     >
       <span
-        className={`absolute rounded-full bg-white transition-transform duration-300 flex items-center justify-center ${
-          current.thumb
-        } ${darkMode ? current.translate : ""}`}
+        className={`absolute rounded-full bg-white transition-transform duration-300 flex items-center justify-center ${current.thumb
+          } ${darkMode ? current.translate : ""}`}
       >
         {darkMode ? (
           <Moon size={current.icon} className="text-black" />

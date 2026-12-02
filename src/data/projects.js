@@ -60,6 +60,22 @@ export const PROJECTS = [
     githubLink: "https://github.com/moquaddaswaris/cinescope-movie-recommender",
   },
   {
+    title: "KarLo – Modern Task Planner",
+    desc: "An open-source task management application built with React, Vite, and Tailwind CSS. KarLo features a clean, responsive interface with task creation, completion, inline editing, archiving, and trash restoration. It includes live search, status filters, light and dark themes, and automatic localStorage persistence for a seamless task management experience.",
+    image: "/projects/karlo.webp",
+    stackKeys: [
+      "React",
+      "Vite",
+      "JavaScript",
+      "Tailwind CSS",
+      "Lucide React",
+      "LocalStorage",
+    ],
+    demoLink: "https://karlo.moquaddaswaris.me",
+    demoText: "View App",
+    githubLink: "https://github.com/moquaddaswaris/karLo",
+  },
+  {
     title: "I2C Bot - Line Maze Solver",
     desc: "An autonomous robotics project designed for line-following and maze navigation using an STM32 microcontroller. The robot integrates multiple IR sensors, IMU-based sensing, and PID control algorithms to achieve accurate path tracking, smooth navigation, and responsive movement. The project focuses on embedded systems, sensor integration, and real-time robotic control.",
     image: "/projects/i2c-bot.webp",
