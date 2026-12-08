@@ -62,6 +62,8 @@ Portfolio/
 │   │   ├── Works.jsx
 │   │   ├── Experience.jsx
 │   │   └── Contact.jsx
+│   ├── utils/                    # Shared UI helpers
+│   │   └── scrollToSection.js    # Eased Framer Motion anchor scrolling
 │   ├── App.jsx                   # Main page composition
 │   ├── index.css                 # Tailwind import & theme variables
 │   └── main.jsx                  # React entry point

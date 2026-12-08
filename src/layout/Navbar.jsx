@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import DarkModeToggle from "../components/DarkModeToggle";
 import { NAV_LINKS, SITE_INFO } from "../data/navigation";
+import { smoothScrollTo } from "../utils/scrollToSection";
 
 const Navbar = () => {
   const [activeSection, setActiveSection] = useState("home");
@@ -31,7 +32,14 @@ const Navbar = () => {
         className="flex items-center justify-between w-full px-8 sm:px-10 py-8 lg:px-12 lg:py-5 bg-background/75 backdrop-blur-md border-b border-espresso/15"
       >
         <div className="logo -my-4">
-          <a href="#home" aria-label={`${SITE_INFO.brand} Home`}>
+          <a
+            href="#home"
+            aria-label={`${SITE_INFO.brand} Home`}
+            onClick={(e) => {
+              e.preventDefault();
+              smoothScrollTo("home");
+            }}
+          >
             <span className="h-full w-auto font-logo lg:text-3xl sm:text-6xl font-bold cursor-pointer transition-all duration-300 hover:text-blue-600 active:text-blue-600">
               {SITE_INFO.brand}
             </span>
@@ -46,6 +54,10 @@ const Navbar = () => {
               <li key={link.href}>
                 <a
                   href={link.href}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    smoothScrollTo(sectionId);
+                  }}
                   className="group relative transition-all duration-300 hover:text-primary active:text-primary active:scale-95"
                 >
                   {link.label}
@@ -70,6 +82,10 @@ const Navbar = () => {
         <div className="mode sm:flex lg:hidden items-center">
           <a
             href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              smoothScrollTo("contact");
+            }}
             className="transition-all group relative duration-300 hover:text-primary active:text-primary active:scale-95"
           >
             <div className="border-foreground/40 rounded-full px-6 py-3 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl font-bold">
@@ -86,6 +102,10 @@ const Navbar = () => {
 
           <a
             href="#skills"
+            onClick={(e) => {
+              e.preventDefault();
+              smoothScrollTo("skills");
+            }}
             className="group relative pr-7 transition-all duration-300 hover:text-primary active:text-primary active:scale-95"
           >
             <div className="border border-foreground/40 rounded-full px-6 py-3 transition-all duration-300 active:scale-95 active:bg-foreground/10 text-4xl font-bold">

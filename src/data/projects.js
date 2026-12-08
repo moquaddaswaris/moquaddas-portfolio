@@ -22,7 +22,7 @@ export const PROJECTS = [
     githubLink: "https://github.com/moquaddaswaris/smart-parking-system",
   },
   {
-    title: "StitchVilla – Bespoke Tailoring & Atelier OS",
+    title: "StitchVilla – Tailoring & Atelier OS",
     desc: "A full-stack paperless tailoring management system built for Fashion Villa, featuring a public catalogue & fitting booking site alongside a role-based staff portal (Owner, Manager, Tailor). Includes instant customer lookup, versioned garment measurements, a 5-stage stitching & rework workflow, live QR-code order tracking, ReportLab PDF slips, payment ledgers, and bilingual (EN/HI) support.",
     image: "/projects/stitchvilla.webp",
     stackKeys: [

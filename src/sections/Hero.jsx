@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
 import { SITE_INFO } from "../data/navigation";
 import { HERO_DESCRIPTION, HERO_ROLES } from "../data/profile";
+import { smoothScrollTo } from "../utils/scrollToSection";
 
 const leftVariants = {
   hidden: { opacity: 0, x: -50 },
@@ -62,7 +63,11 @@ const Hero = () => {
           >
             <a
               href="#works"
-              className="inline-flex items-center justify-center relative overflow-hidden group lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]"
+              onClick={(e) => {
+                e.preventDefault();
+                smoothScrollTo("works");
+              }}
+              className="inline-flex items-center justify-center relative overflow-hidden group lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-[#3a2e23] dark:bg-buttons text-background hover:opacity-80 active:opacity-85 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]"
             >
               <span className="relative z-10">View Projects</span>
               <span className="absolute top-0 -left-full h-full w-1/3 -skew-x-12 bg-white/40 blur-sm transition-all duration-700 group-hover:left-[140%] group-active:left-[140%]" />
@@ -87,7 +92,7 @@ const Hero = () => {
             opacity: { duration: 0.8, ease: "easeOut" },
             y: { repeat: Infinity, duration: 4, ease: "easeInOut", delay: 0.8 },
           }}
-          className="profile-image w-[90%] lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden bg-surface/80 border border-espresso/20 rounded-4xl mt-2 shadow-md hover:scale-105 active:scale-95 transition-transform duration-300"
+          className="profile-image w-[90%] lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden bg-surface/45 border border-espresso/20 rounded-4xl mt-2 shadow-md hover:scale-105 active:scale-95 transition-transform duration-300"
         >
           <img
             className="w-full h-full object-cover"
