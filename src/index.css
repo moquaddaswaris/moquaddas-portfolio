@@ -1,15 +1,19 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
-    --color-background: #f8f3e9;
-    --color-foreground: #4d4d4d;
+    --color-background: #f6f0e4;
+    --color-surface: #e6ddd0;
+    --color-espresso: #4d3e30;
+    --color-foreground: #4c4036;
 
-    --color-primary: #222222;
-    --color-secondary: #7b7b7b;
-    --color-tertiary: #f8f8f8;
+    --color-primary: #1d1814;
+    --color-secondary: #75675a;
+    --color-tertiary: #faf7f0;
 
-    --color-dark: #010101;
-    --color-buttons: #4d4d4d;
+    --color-dark: #1d1814;
+    --color-buttons: #4d3e30;
 
     --font-main: "Outfit", sans-serif;
     --font-heading: "Lobster", cursive;
@@ -19,25 +23,34 @@
 
 /* Dark Theme */
 .dark {
-    --color-background: #222222;
-    --color-foreground: #7b7b7b;
+    --color-background: #1a1613;
+    --color-surface: #27201b;
+    --color-espresso: #332922;
+    --color-foreground: #a89b8d;
 
-    --color-primary: #f5f5f5;
-    --color-secondary: #b0b0b0;
-    --color-tertiary: #f8f8f8;
+    --color-primary: #f6efe3;
+    --color-secondary: #b9ab9c;
+    --color-tertiary: #faf7f0;
 
-    --color-buttons: #f5f5f5;
+    --color-buttons: #e6ddd0;
 }
 
 body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 html,
 body {
   overflow-x: clip;
   scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a,
+button {
+  touch-action: manipulation;
 }
 
 @keyframes slideUp {

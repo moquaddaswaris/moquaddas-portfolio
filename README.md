@@ -47,6 +47,7 @@ Portfolio/
 │   │   ├── SkillCard.jsx
 │   │   └── ThankyouPanel.jsx
 │   ├── data/                     # Centralized content & configuration
+│   │   ├── experience.js         # Experience timeline & achievements
 │   │   ├── navigation.js         # Site info, navbar links, social links
 │   │   ├── profile.js            # Hero & About section content
 │   │   ├── projects.js           # Project showcase entries
@@ -59,6 +60,7 @@ Portfolio/
 │   │   ├── About.jsx
 │   │   ├── Skills.jsx
 │   │   ├── Works.jsx
+│   │   ├── Experience.jsx
 │   │   └── Contact.jsx
 │   ├── App.jsx                   # Main page composition
 │   ├── index.css                 # Tailwind import & theme variables

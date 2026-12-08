@@ -24,7 +24,7 @@ const About = () => {
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
       id="about"
-      className="min-h-screen flex sm:flex sm:flex-col lg:flex-row lg:gap-12 gap-15 px-6 sm:px-10 lg:justify-center lg:items-center overflow-x-clip"
+      className="min-h-screen bg-surface/45 flex sm:flex sm:flex-col lg:flex-row lg:gap-12 gap-15 px-6 sm:px-10 py-16 lg:py-0 lg:justify-center lg:items-center overflow-x-clip"
     >
       <div className="about h-auto w-full lg:flex-1 lg:max-w-3xl lg:px-0 sm:px-5 sm:pb-10">
         <h2 className="lg:flex gap-2 lg:text-6xl sm:text-9xl lg:pb-4 font-heading sm:pb-15">

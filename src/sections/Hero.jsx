@@ -33,12 +33,12 @@ const Hero = () => {
         <div className="text-content sm:flex sm:flex-col justify-center lg:h-[50vh] lg:w-[45vw] w-[90%]">
           <motion.h1
             variants={itemVariants}
-            className="name lg:text-[110px] sm:text-[11rem] sm:leading-none font-heading lg:pb-4 sm:pb-12 sm:pt-10"
+            className="name lg:text-[110px] sm:text-[11rem] sm:leading-none font-heading text-primary lg:pb-4 sm:pb-12 sm:pt-10"
           >
             Hi, I'm {SITE_INFO.shortName}
           </motion.h1>
 
-          <div className="tech-stack font-bold font-sans! lg:text-xl sm:text-5xl w-full sm:max-w-200 pt-5">
+          <div className="tech-stack font-bold font-sans! text-espresso dark:text-primary/90 lg:text-xl sm:text-5xl w-full sm:max-w-200 pt-5">
             <TypeAnimation
               sequence={HERO_ROLES}
               wrapper="span"
@@ -47,7 +47,7 @@ const Hero = () => {
             />
           </div>
 
-          <div className="line sm:h-px lg:p-px w-[90%] bg-primary/60 mb-7 lg:mt-2 sm:mt-4"></div>
+          <div className="line sm:h-px lg:p-px w-[90%] bg-espresso/45 dark:bg-primary/45 mb-7 lg:mt-2 sm:mt-4"></div>
 
           <motion.p
             variants={itemVariants}
@@ -87,7 +87,7 @@ const Hero = () => {
             opacity: { duration: 0.8, ease: "easeOut" },
             y: { repeat: Infinity, duration: 4, ease: "easeInOut", delay: 0.8 },
           }}
-          className="profile-image w-[90%] lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden border border-foreground/30 rounded-4xl mt-2 shadow-sm hover:scale-105 active:scale-95 transition-transform duration-300"
+          className="profile-image w-[90%] lg:h-137.5 lg:w-137.5 sm:h-250 overflow-hidden bg-surface/80 border border-espresso/20 rounded-4xl mt-2 shadow-md hover:scale-105 active:scale-95 transition-transform duration-300"
         >
           <img
             className="w-full h-full object-cover"

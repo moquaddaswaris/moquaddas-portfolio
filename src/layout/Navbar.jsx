@@ -28,7 +28,7 @@ const Navbar = () => {
     <header className="sticky top-0 z-50 w-full">
       <nav
         aria-label="Primary navigation"
-        className="flex items-center justify-between w-full px-8 sm:px-10 py-8 lg:px-12 lg:py-5 bg-white/10 backdrop-blur-md border-b border-foreground/20"
+        className="flex items-center justify-between w-full px-8 sm:px-10 py-8 lg:px-12 lg:py-5 bg-background/75 backdrop-blur-md border-b border-espresso/15"
       >
         <div className="logo -my-4">
           <a href="#home" aria-label={`${SITE_INFO.brand} Home`}>
@@ -53,7 +53,7 @@ const Navbar = () => {
                     className={`absolute left-0 -bottom-0.5 lg:h-0.5 bg-blue-600 transition-all duration-300 ${
                       activeSection === sectionId
                         ? "w-full"
-                        : "w-0 group-hover:w-full"
+                        : "w-0 group-hover:w-full group-active:w-full"
                     }`}
                   ></span>
                 </a>
@@ -79,7 +79,7 @@ const Navbar = () => {
               className={`absolute left-0 -bottom-0.5 ml-6 h-1 bg-blue-600 transition-all duration-300 ${
                 activeSection === "contact"
                   ? "w-[70%]"
-                  : "w-0 group-hover:w-full"
+                  : "w-0 group-hover:w-full group-active:w-[70%]"
               }`}
             ></span>
           </a>

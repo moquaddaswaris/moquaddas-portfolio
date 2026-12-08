@@ -56,7 +56,7 @@ const DarkModeToggle = ({ size = "md" }) => {
       type="button"
       aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
       onClick={() => setDarkMode((prev) => !prev)}
-      className={`cursor-pointer relative rounded-full transition-colors duration-300 ${current.button
+      className={`cursor-pointer relative rounded-full transition-all duration-300 active:scale-95 ${current.button
         } ${darkMode ? "bg-foreground" : "bg-gray-300"}`}
     >
       <span

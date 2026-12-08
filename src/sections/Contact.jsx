@@ -171,7 +171,7 @@ const Contact = () => {
                   {...(external
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
-                  className="flex lg:w-55 sm:w-95 sm:h-35 lg:h-full rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-4 active:border-primary/90 active:shadow-lg border-transparent hover:shadow-lg hover:border-foreground/10 hover:border"
+                  className="flex lg:w-55 sm:w-95 sm:h-35 lg:h-full rounded-2xl transition-all duration-300 hover:-translate-y-1 active:-translate-y-1 active:scale-95 active:border-primary/90 active:shadow-lg active:bg-surface/65 border-transparent hover:shadow-lg hover:bg-surface/65 hover:border-espresso/20 hover:border"
                 >
                   <div className="flex font-sans gap-2 justify-center items-center p-2">
                     <Icon
@@ -215,7 +215,7 @@ const Contact = () => {
           >
             <form
               onSubmit={handleSubmit}
-              className="pl-9 pt-10 pb-7 bg-foreground/90 text-tertiary lg:rounded-3xl hover:shadow-lg hover:-translate-y-1 active:-translate-y-4 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[55vh] sm:w-[85vw] sm:rounded-4xl sm:mb-15 lg:mb-0"
+              className="pl-9 pt-10 pb-7 bg-espresso text-tertiary shadow-xl lg:rounded-3xl hover:shadow-2xl active:shadow-2xl hover:-translate-y-1 active:-translate-y-1 transition-all duration-300 lg:h-full lg:w-[40vw] sm:h-[55vh] sm:w-[85vw] sm:rounded-4xl sm:mb-15 lg:mb-0"
             >
             <div className="lg:text-[45px] sm:text-[80px] font-semibold font-sans gap-2">
               Get in touch.
@@ -233,7 +233,7 @@ const Contact = () => {
                 value={formData.name}
                 onChange={handleChange}
                 required
-                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
+                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-dark outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
               />
             </div>
             <div className="lg:py-2 sm:py-5 flex flex-col sm:gap-2 lg:gap-0">
@@ -250,7 +250,7 @@ const Contact = () => {
                 onChange={handleChange}
                 type="email"
                 required
-                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
+                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-dark outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
               />
             </div>
             <div className="lg:py-2 sm:py-5 flex flex-col sm:gap-2 lg:gap-0">
@@ -267,7 +267,7 @@ const Contact = () => {
                 type="tel"
                 onChange={handleChange}
                 required
-                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
+                className="w-[90%] lg:h-9 sm:h-20 sm:rounded-4xl lg:rounded-xl bg-tertiary cursor-pointer text-dark outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl"
               />
             </div>
             <div className="lg:py-2 sm:py-5 pb-3 flex flex-col sm:gap-2 lg:gap-0">
@@ -289,15 +289,16 @@ const Contact = () => {
                     handleSubmit(e);
                   }
                 }}
-                className="w-[90%] lg:h-25 sm:h-60 lg:rounded-xl sm:rounded-4xl bg-tertiary cursor-pointer text-foreground outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl lg:pt-1 sm:pt-3"
+                className="w-[90%] lg:h-25 sm:h-60 lg:rounded-xl sm:rounded-4xl bg-tertiary cursor-pointer text-dark outline-none lg:pl-2 sm:pl-4 lg:text-base sm:text-4xl lg:pt-1 sm:pt-3"
               ></textarea>
             </div>
             <button
               type="submit"
               disabled={isLoading}
-              className="lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-buttons text-background hover:opacity-60 active:opacity-80 transition-all duration-300 hover:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]"
+              className="group relative overflow-hidden lg:rounded-3xl font-semibold font-sans! lg:px-5 lg:py-3 bg-tertiary text-dark hover:opacity-85 active:opacity-90 transition-all duration-300 hover:-translate-y-0.5 active:-translate-y-0.5 active:scale-95 cursor-pointer sm:px-12 sm:py-8 sm:rounded-full sm:text-4xl lg:text-[18px]"
             >
-              Submit
+              <span className="relative z-10">Submit</span>
+              <span className="absolute top-0 -left-full h-full w-1/3 -skew-x-12 bg-espresso/20 blur-sm transition-all duration-700 group-hover:left-[140%] group-active:left-[140%]" />
             </button>
             </form>
           </motion.div>
@@ -307,8 +308,8 @@ const Contact = () => {
       {isLoading && (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50">
           <div className="bg-tertiary lg:rounded-2xl sm:rounded-4xl lg:px-8 sm:px-25 lg:py-6 sm:py-26 shadow-xl flex flex-col items-center gap-4">
-            <div className="lg:w-10 lg:h-10 sm:h-20 sm:w-20 lg:border-4 sm:border-8 border-black border-t-transparent rounded-full animate-spin"></div>
-            <p className="text-foreground font-semibold sm:text-5xl lg:text-base lg:pt-2 sm:pt-7">
+            <div className="lg:w-10 lg:h-10 sm:h-20 sm:w-20 lg:border-4 sm:border-8 border-dark border-t-transparent rounded-full animate-spin"></div>
+            <p className="text-dark font-semibold sm:text-5xl lg:text-base lg:pt-2 sm:pt-7">
               Sending your message...
             </p>
           </div>

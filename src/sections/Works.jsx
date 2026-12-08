@@ -26,7 +26,7 @@ const projectItem = {
 
 const Works = () => {
   return (
-    <section id="works" className="min-h-screen scroll-mt-18 overflow-x-clip">
+    <section id="works" className="min-h-screen scroll-mt-18 overflow-x-clip bg-surface/35 pt-10">
       <div className="lg:pb-15 sm:pb-20 mx-auto text-center flex flex-col items-center">
         <h2 className="lg:text-7xl sm:text-8xl font-heading mb-3 sm:mt-7 lg:mt-2 lg:flex-row sm:flex sm:flex-col sm:justify-start lg:gap-4">
           <motion.span
@@ -54,7 +54,7 @@ const Works = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
-          className="font-sans px-7 lg:px-80 lg:text-base text-[2.5rem] leading-none"
+          className="font-sans px-7 lg:px-80 lg:text-base text-[2rem] leading-none"
         >
           A collection of projects that demonstrate my skills in software
           development, robotics, and electronics. Each project represents a

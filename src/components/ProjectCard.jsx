@@ -9,7 +9,7 @@ const LIFT_TRANSITION =
 const StackBullet = memo(function StackBullet({ techStack }) {
   return (
     <div
-      className={`w-auto min-h-5 rounded-full bg-tertiary/80 lg:px-3 px-6 lg:py-1 py-2.5 flex justify-center items-center font-semibold lg:text-[13px] sm:text-[2rem] border-primary/80 border cursor-default ${LIFT_TRANSITION}`}
+      className={`w-auto min-h-5 rounded-full bg-tertiary/90 text-dark lg:px-3 px-6 lg:py-1 py-2.5 flex justify-center items-center font-semibold lg:text-[13px] sm:text-[2rem] border-espresso/40 border cursor-default ${LIFT_TRANSITION}`}
     >
       {techStack}
     </div>

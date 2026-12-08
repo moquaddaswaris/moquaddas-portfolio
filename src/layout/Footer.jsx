@@ -3,8 +3,8 @@ import { SITE_INFO, SOCIAL_LINKS } from "../data/navigation";
 
 const Footer = () => {
   return (
-    <footer className="lg:border-foreground/20 sm:border-foreground/90 lg:py-8 sm:py-12 flex flex-col">
-      <div className="w-[95%] h-px bg-foreground/20 mb-6 mx-auto"></div>
+    <footer className="lg:border-espresso/20 sm:border-espresso/40 lg:py-8 sm:py-12 flex flex-col">
+      <div className="w-[95%] h-px bg-espresso/20 mb-6 mx-auto"></div>
       <div className="max-w-6xl mx-auto px-6 lg:flex gap-130">
         <div className="flex items-center gap-1">
           <span className="lg:text-[18px] text-[35px] text-foreground pt-px">

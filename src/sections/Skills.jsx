@@ -32,7 +32,7 @@ const Skills = () => {
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto origin-center"
+        className="w-[90%] h-px bg-espresso/20 mb-7 mx-auto origin-center"
       ></motion.div>
 
       <div className="lg:flex">
@@ -119,7 +119,7 @@ const Skills = () => {
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="w-[90%] h-px bg-foreground/20 mb-7 mx-auto origin-center"
+        className="w-[90%] h-px bg-espresso/20 mb-7 mx-auto origin-center"
       ></motion.div>
     </section>
   );
